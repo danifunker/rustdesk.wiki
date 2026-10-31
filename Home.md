@@ -1,13 +1,14 @@
 # Welcome to the R-Desk wiki!
 
+**[Downloads](Downloads): the latest build of everything, kept current automatically.**
+
 ## For R-DeskWay builds (RustDesk Agent for Wayland fully functional)
 
-https://github.com/danifunker/rustdesk/releases/tag/r-deskway-1.5.0
+Latest release: see [Downloads](Downloads)
 
 
 ## For R-DeskVint builds (Vintage Operating Systems)
-Downloads:
-https://github.com/danifunker/rustdesk/releases/tag/r-deskway-1.5.0
+Downloads: see [Downloads](Downloads) (each agent has its own `vintage-*` release)
 
 ### Sun Solaris 9/10
 [README](https://github.com/danifunker/rustdesk/blob/vintage-agents/rustdesk-sparc-agent/README.md)
