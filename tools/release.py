@@ -6,6 +6,7 @@ Every product has its own releases, named by tag:
   r-deskway-<version>               R-DeskWay, the Linux packages (unattended-wayland-ci)
   vintage-<platform>-<version>      one vintage agent (vintage-agents); a new release each
                                     time that agent is updated, e.g. vintage-winnt-20261030-feaa6be71
+                                    (vintage-winnt-arm-<build>: the PINT build, a series of its own)
 
 Downloads.md is GENERATED from the releases list: for each platform it links the files of
 the newest published release. Never edit it by hand; change PLATFORMS below instead.
@@ -66,6 +67,12 @@ PLATFORMS = [
          docs=f"{BLOB}/crustdesk-winnt/README.md"),
     dict(prefix="vintage-winnt", product="C-Desk-Vint", machine="Windows NT 4.0",
          cpu="PowerPC", files=r"-PPC-.*\.(exe|zip)$", kind="Agent only",
+         docs=f"{BLOB}/crustdesk-winnt/README.md"),
+    # its own series (vintage-winnt-arm-<build>): built by PINT's build on a runner, not with
+    # the x86 and PowerPC builds, so it is released on its own
+    dict(prefix="vintage-winnt-arm", product="C-Desk-Vint",
+         machine="Windows NT 4.0 on the Raspberry Pi (PINT)",
+         cpu="ARM (Pi 2, 3, 4)", files=r"-ARM-.*\.(exe|zip)$", kind="Agent only",
          docs=f"{BLOB}/crustdesk-winnt/README.md"),
 ]
 
